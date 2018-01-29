@@ -4,10 +4,12 @@ Luis Paulo Da Costa Souza luispaulo_costasouza@yahoo.com.br (1),Maria Rayara Bal
 (1) Engenharia De Controle e Automação
 
 ## Resumo
-
 ## Introdução
 ## Materiais e Métodos
 ## Desenvolvimento
+### 1. Braço
+### 2. Esteira
+### 3. Visão Computacional
 ## Resultados e Discussões
 ## Considerações Finais
 ## Referências 
