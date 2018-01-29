@@ -11,6 +11,9 @@ Vinícius Rocha Lima Da Silva viniciuslim00@gmail.com(1)
 ## Resumo
 ## Introdução
 ## Materiais e Métodos
+### 1. Braço
+### 2. Esteira
+### 3. Visão Computacional
 ## Desenvolvimento
 ### 1. Braço
 ### 2. Esteira
