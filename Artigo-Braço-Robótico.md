@@ -20,7 +20,7 @@ Vinícius Rocha Lima Da Silva viniciuslim00@gmail.com(1)
 ### 3. Visão Computacional
 ## Resultados e Discussões
 ## Considerações Finais
-## Referências 
+## Referências Bibliógraficas
 Feliciano F.; De Souza I. ; Leta F. VISÃO COMPUTACIONAL APLICACADA À METROLOGIA DIMENSIONAL AUTOMATIZADA: CONSIDERAÇÕES SOBRE SUA EXATIDÃO. 2005                              <http://www.uff.br/engevista/2_7Engevista04.pdf>. Acesso em: 05 /01/2018
 
 Rodrigues Silva Victoriano E.; de Oliveira Santos D.; Maciel R.; RECONHECIMENTO DE IMAGEM ATRAVÉS DA VISÃO DE MÁQUINA. <https://www.aedb.br/wp-content/uploads/2015/04/214130.pdf>. Acesso em: 05/01/2018
