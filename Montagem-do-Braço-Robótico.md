@@ -23,5 +23,11 @@ vamos utilizar 4 parafuso de 20mm, 4 porcas e as peças em mdf 1, 2 e 3.
 ![Figura 2](C:\Users\usuario\Desktop\Montagem Braço)
 Para prender o servo vamos utilizar os parafusos M3x8mm.
 ![Figura 3](C:\Users\usuario\Desktop\Montagem Braço)
+A base montada ficará com a imagem abaixo:
+![Figura 4](C:\Users\usuario\Desktop\Montagem Braço)
+
+* Corpo do braço:
+Vamos utilizar 4 parafusos M3x12, 4 porcas e as peças em mdf 4,5,6,7,8,9.
+
 
 
