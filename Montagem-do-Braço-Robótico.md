@@ -57,9 +57,26 @@ Observação: Se utilizar os parafusos errados eles irão sobrepor o limite e ac
 ![Figura 13](C:\Users\usuario\Desktop\Montagem Braço)
 
 * A haste condutora da garra
+Vamos utilizar 1 parafuso M3x12, 1 parafuso M3x8 e as peças em mdf 20, 27, 29.
+Com ajuda do Arduíno posicione o servo em 90° para poder conectar o bracinho do servo e conecte a garra em uma posição totalmente aberta.
+Observação: Não tente mover os servos manualmente, pois isso pode danificar as engrenagens do mesmo. Outro método é usar um posicionador de servos.
+![Figura 14](Users\usuario\Desktop\Montagem Braço))
 
+* Adcionando os servos 
+Antes de unir as pontas, posicione os servos para uma posição de 90°.
+![Figura 15](Users\usuario\Desktop\Montagem Braço)
 
+* Anexando a garra
+Devemos atentar para as partes em destaque na figura para o perfeito alinhamento.
+![Figura 16](Users\usuario\Desktop\Montagem Braço)
+
+* Resultado final da montagem do braço robótico
+![Figura 17](C:\Users\usuario\Desktop\Montagem Braço)
+![Figura 18](C:\Users\usuario\Desktop\Montagem Braço)
  
+
+
+
 
 
  
