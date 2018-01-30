@@ -43,6 +43,11 @@ Agora podemos parafusar a peça usando o parafuso M3x6 para prender no corpo do 
 * O elevador
 No elevador utilizaremos 2 parafusos M3x6, 2 parafusos M3x12, 2 porcas e as peças em mdf 13,14,15,16,18,28.
 Observação: atentar para a arruela (peça 28) que é utilizada como espaçador, caso não for adicionada o braço ficará desalinhado e travando.
+![Figura 10](C:\Users\usuario\Desktop\Montagem Braço)
+
+* o Extensor
+
+
 
 
 
