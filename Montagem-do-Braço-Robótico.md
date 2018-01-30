@@ -32,6 +32,20 @@ Vamos utilizar 4 parafusos M3x12, 4 porcas e as peças em mdf 4,5,6,7,8,9.
 Nesse processo vamos usar o suporte que acompanha o servo e dois parafusos que acompanham o kit do servo, e parafusos na parte inferior do corpo do braço, conforme  a figura abaixo:
 ![Figura 6](C:\Users\usuario\Desktop\Montagem Braço)
 
+* Braço principal:
+Vamos utilizar 1 parafuso M3x6, 2 parafusos M3x12, 2 porcas e as peças em mdf 10, 11, 12.
+![Figura 7](C:\Users\usuario\Desktop\Montagem Braço)
+Mas antes de começarmos a parafusar vamos observar um detalhe importante, que poderá impedir a entrada da chave para colocação do parafuso. Comece colocando o parafuso que acompanha o kit do servo conforme indicado na figura abaixo:
+![Figura8](C:\Users\usuario\Desktop\Montagem Braço)
+Agora podemos parafusar a peça usando o parafuso M3x6 para prender no corpo do braço e os parafusos M3x12 para fixar as peças 10, 11 e 12 conforme indicado na figura:
+![Figura 9](C:\Users\usuario\Desktop\Montagem Braço)
+
+* O elevador
+
+
+
+
+
 
 
 
