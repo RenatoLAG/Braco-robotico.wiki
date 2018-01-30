@@ -45,7 +45,25 @@ No elevador utilizaremos 2 parafusos M3x6, 2 parafusos M3x12, 2 porcas e as peç
 Observação: atentar para a arruela (peça 28) que é utilizada como espaçador, caso não for adicionada o braço ficará desalinhado e travando.
 ![Figura 10](C:\Users\usuario\Desktop\Montagem Braço)
 
-* o Extensor
+* O Extensor
+Vamos utilizar 3 parafusos M3x6, as peças em mdf 16,17,19 e uma peça do kit do servo motor.
+Observação: Atentar para a peça que está marcada em "X" ela é parecida com a que vamos usar porém de tamanho menor.
+![Figura 11](C:\Users\usuario\Desktop\Montagem Braço)
+
+* A Garra
+Para a garra vamos utilizar 2 parafusos M3x6, 4 parafusos M3x8, 2 parafusos M3x10, 1 servo motor e as peças em mdf 21, 22, 23, 24, 25, 26.
+Observação: Se utilizar os parafusos errados eles irão sobrepor o limite e acabarão tocando com a engrenagem da garra.
+![Figura 12](C:\Users\usuario\Desktop\Montagem Braço)
+![Figura 13](C:\Users\usuario\Desktop\Montagem Braço)
+
+* A haste condutora da garra
+
+
+ 
+
+
+ 
+
 
 
 
