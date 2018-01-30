@@ -3,7 +3,7 @@
 O braço robótico é um braço mecânico desenvolvido para executar um determinado movimento, é comumente utilizado junto de plataformas como Raspberry Pi e Arduíno.
 Para realizar o controle do movimento do braço, vamos utilizar servo motores de 180° conectados diretamente ao Arduíno.
 * Materiais usados na montagem do braço:
-- 33 peças em mdf
+- 33 peças em mdf conforme a figura 1
 - 4 servos towerpro9g
 - 4 parafusos M3 de 20mm
 - 6 parafusos M3 de 12mm
@@ -14,4 +14,9 @@ Para realizar o controle do movimento do braço, vamos utilizar servo motores de
 
 * A seguir iremos numerar as peças para facilitar a montagem do braço:
 ![Figura1](C:\Users\usuario\Desktop\Montagem Braço)
-* 
+* Montagem da base:
+vamos utilizar 4 parafuso de 20mm, 4 porcas e as peças em mdf 1, 2 e 3.
+![Figura 2](C:\Users\usuario\Desktop\Montagem Braço)
+Para prender o servo vamos utilizar os parafusos M3x8mm.
+![Figura 3](C:\Users\usuario\Desktop\Montagem Braço)
+
