@@ -28,6 +28,10 @@ A base montada ficará com a imagem abaixo:
 
 * Corpo do braço:
 Vamos utilizar 4 parafusos M3x12, 4 porcas e as peças em mdf 4,5,6,7,8,9.
+![Figura 5](C:\Users\usuario\Desktop\Montagem Braço)
+Nesse processo vamos usar o suporte que acompanha o servo e dois parafusos que acompanham o kit do servo, e parafusos na parte inferior do corpo do braço, conforme  a figura abaixo:
+![Figura 6](C:\Users\usuario\Desktop\Montagem Braço)
+
 
 
 
