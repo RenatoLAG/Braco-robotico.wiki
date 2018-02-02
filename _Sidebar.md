@@ -17,7 +17,7 @@ Para realizar o controle do movimento do braço, vamos utilizar servo motores de
 
 ***
 A seguir iremos numerar as peças para facilitar a montagem do braço:
-[Figura1]([img]https://i.imgur.com/Dr4RyyV.png[/img])
+[Figura 1](https://imgur.com/Dr4RyyV)
 
 * Montagem da base:
 vamos utilizar 4 parafuso de 20mm, 4 porcas e as peças em mdf 1, 2 e 3.
