@@ -154,9 +154,7 @@ Existem também módulos de saída especiais. Alguns exemplos são:
 - Módulos para I.H.M. ( Interface Homem Máquina ); 
 - Etc.
 
-## PRINCÍPIO DE FUNCIONAMENTO - DIAGRAMA EM BLOCOS
 
- 
 
 ### INICIALIZAÇÃO
 
