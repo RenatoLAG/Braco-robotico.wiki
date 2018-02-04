@@ -59,7 +59,7 @@ Observação: Atentar para a peça que está marcada em "X" ela é parecida com 
 * A Garra
 Para a garra vamos utilizar 2 parafusos M3x6, 4 parafusos M3x8, 2 parafusos M3x10, 1 servo motor e as peças em mdf 21, 22, 23, 24, 25, 26.
 Observação: Se utilizar os parafusos errados eles irão sobrepor o limite e acabarão tocando com a engrenagem da garra.
-[Figura 12](https://imgur.com/o30o11U)
+[Figura 12](https://imgur.com/o30o11U) e
 [Figura 13](https://imgur.com/cMl1ARN)
 
 * A haste condutora da garra
@@ -77,5 +77,5 @@ Devemos atentar para as partes em destaque na figura para o perfeito alinhamento
 [Figura 16](https://imgur.com/Rb2g8ZB)
 
 * Resultado final da montagem do braço robótico
-[Figura 17](https://imgur.com/Rb2g8ZB)
+[Figura 17](https://imgur.com/Rb2g8ZB) e
 [Figura 18](https://imgur.com/LEzPsuw)
