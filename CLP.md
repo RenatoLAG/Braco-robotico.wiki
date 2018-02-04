@@ -30,10 +30,7 @@ Atualmente existe uma preocupação em padronizar protocolos de comunicação pa
 O C.L.P. é um sistema microprocessado, ou seja, constituí - se de um microprocessador (ou microcontrolador), um Programa Monitor , uma Memória de Programa , uma Memória de Dados, uma ou mais Interfaces de Entrada, uma ou mais Interfaces de Saída e Circuitos Auxiliares.
 
  
-Figura  – Estutura de um CLP
-
-
-
+[Figura 1 – Estutura de um CLP](https://imgur.com/a/4qIzL)
 
 
 
@@ -90,7 +87,7 @@ São circuitos utilizados para adequar eletricamente os sinais de entrada para q
 
 As entradas digitais podem ser construídas para operarem em corrente contínua (24 VCC) ou em corrente alternada (110 ou 220 VCA). Podem ser também do tipo N (NPN) ou do tipo P (PNP). No caso do tipo N, é necessário fornecer o potencial negativo (terra ou neutro) da fonte de alimentação ao borne de entrada para que a mesma seja ativada. No caso do tipo P é necessário fornecer o potencial positivo (fase) ao borne de entrada. Em qualquer dos tipos é de praxe existir uma isolação galvânica entre o circuito de entrada e a CPU. Esta isolação é feita normalmente através de optoacopladores. As entradas de 24 VCC são utilizadas quando a distância entre os dispositivos de entrada e o CLP não excedam 50 m. Caso contrário, o nível de ruído pode provocar disparos acidentais.
 
-Exemplo de circuito de entrada digital 24 VCC:
+[Exemplo de circuito de entrada digital 24 VCC:](https://imgur.com/lrJNxn5)
  
 
 ### ENTRADAS ANALÓGICAS
@@ -105,7 +102,7 @@ As Interfaces de Entrada Analógica permitem que o CLP possa manipular grandezas
 
 Uma informação importante a respeito das entradas analógicas é a sua resolução. Esta é normalmente medida em Bits. Uma entrada analógica com um maior número de bits permite uma melhor representação da grandeza analógica. Por exemplo: Uma placa de entrada analógica de 0 á 10VCC com uma resolução de 8 bits permite uma sensibilidade de 39,2mV , enquanto que a mesma faixa em uma entrada de 12 bits permite uma sensibilidade de 2,4mV e uma de 16 bits permite uma sensibilidade de 0,2mV.
 
-Exemplo de um circuito de entrada analógico:
+[Exemplo de um circuito de entrada analógico](https://imgur.com/lrJNxn5)
 
  
 
@@ -120,17 +117,14 @@ Os Módulos ou Interfaces de Saída adequam eletricamente os sinais vindos do mi
 - Inversores de frequência;
 - Etc.
 
-As saídas digitais podem ser construídas de três formas básicas: Saída digital a Relé, Saída digital 24 VCC e Saída digital à Triac. Nos três casos, também é de praxe, prover o circuito de um isolamento galvânico, normalmente opto - acoplado. Exemplo de saída digital a relé:
+As saídas digitais podem ser construídas de três formas básicas: Saída digital a Relé, Saída digital 24 VCC e Saída digital à Triac. Nos três casos, também é de praxe, prover o circuito de um isolamento galvânico, normalmente opto - acoplado. 
+
+[Exemplo de saída digital a relé:](https://imgur.com/IVcfUQe)
  
 
-Exemplo de saída digital a transistor:
+[Exemplo de saída digital a transistor:](https://imgur.com/XBx1NiE)
  
-
-
-
-
-
-Exemplo de saída digital a Triac:
+[  Exemplo de saída digital a Triac:](https://imgur.com/XBx1NiE)
  
 
 ### SAÍDAS ANALÓGICAS:
@@ -143,7 +137,7 @@ Os módulos ou interfaces de saída analógica convertem valores numéricos, em 
 - Posicionadores rotativos; 
 -Etc.
 
-Exemplo de circuito de saída analógico:
+[Exemplo de circuito de saída analógico:](https://imgur.com/mn4cqde)
  
 
 Existem também módulos de saída especiais. Alguns exemplos são: 
@@ -192,7 +186,7 @@ A linguagem de programação trata-se simplesmente das instruções passadas via
 ### Texto Estruturado (Strutured Text – ST): 
 
 É uma linguagem de alto nível muito poderosa, com raízes em Pascal e “C”. Contém todos os elementos essências de uma linguagem de programação moderna, incluindo condicionais (IF-THEN-ELSE e CASE OF) e iterações (FOR, WHILE e REPEAT).
-Exemplo:
+[Exemplo:](https://imgur.com/41il89O)
 
  
 
@@ -200,7 +194,7 @@ Exemplo:
 ###  Lista de Instruções (Instruction List – IL)
 
 Consiste de uma sequência de comandos padronizados correspondentes a funções. Assemelha-se a linguagem Assembler. O programa representado pela linguagem descritiva “Se as entradas E00 e E01 estiverem ligadas, então ligar saída S80” Pode ser representado em lista de instruções por:
- 
+ [Exemplo 2](https://imgur.com/nj3DHaM)
 
 
 ## LINGUAGENS GRÁFICAS:
@@ -209,17 +203,19 @@ Consiste de uma sequência de comandos padronizados correspondentes a funções.
 ###  Diagrama Ladder (LD)
 
 A linguagem Ladder é, conforme mencionado anteriormente, a linguagem de programação de PLCs mais comum e a mais difundida, é também conhecida como lógica de diagrama de contatos, pois se assemelha à tradicional notação de diagramas elétricos e de painéis de controle a relés. O mesmo esquema elétrico apresentado no exemplo anterior pode ser representado em diagrama Ladder por:
-
+[Exemplo 3](https://imgur.com/qlyCO5L)
  
 
 ### Diagrama Blocos Funcionais (Function Block Diagram – FBD)
 
 O diagrama funcional é uma forma gráfica de representação de instruções ou comandos que devem ser executados. É baseado em blocos funcionais, por exemplo, uma porta AND. Estes blocos são em geral utilizados dentro de lógicas ladder. O programa representado pela linguagem descritiva “Se as entradas E00 e E01 estiverem ligadas, então ligar saída S80” pode ser representado em blocos funcionais por:
  
+[Exemplo 4](https://imgur.com/hRnaush)
 
 Dentro dos elementos comuns definidos pela norma  existe o Seqüenciamento Gráfico de Funções ou Sequential Function Chart (SFC). O SFC descreve graficamente o comportamento seqüencial de um programa de controle e é derivado das técnicas de modelagem por Redes de Petri e da norma IEC 848 que define o padrão Grafcet.
 O SFC consiste de passos, interligados com blocos de ações e transições. Cada passo representa um estado particular do sistema sendo controlado. Cada elemento ou programa nesta linguagem pode ser programado em qualquer linguagem textual ou gráfica IEC, incluindo-se o próprio SFC quando disponível na ferramenta de programação em questão.
 Devido a sua estrutura geral ser mais adequada à representação global de projetos de automação e de programas de grande porte, o SFC funciona também como uma ferramenta de comunicação entre equipes de projetistas, integrando pessoas de diferentes formações, departamentos e países. A figura a seguir exemplifica um trecho de código em SFC:
+[Exemplo 4](https://imgur.com/pOb3Jhq)
 
  
 
