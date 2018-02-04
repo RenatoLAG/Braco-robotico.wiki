@@ -1,4 +1,4 @@
-# CONSTRUÇÃO DE UM MANIPULADOR ROBÓTICO CONTROLADO POR VISÃO COMPUTACIONAL
+# CONSTRUÇÃO DE UM MANIPULADOR ROBÓTICO CONTROLADO POR CLP
 
 Luis Paulo Da Costa Souza luispaulo_costasouza@yahoo.com.br(1),
 Maria Rayara Balieiro Gomes rayara.balieiro@gmail.com(1),
